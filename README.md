@@ -18,8 +18,9 @@ Activities made for a youth Sunday-school class: one passage, one activity, most
 | 4 | 마태복음 3:17–4:11 · Matthew 3:17–4:11 | [Operation Zero · 작전명: 제로](lessons/04-matthew-4-operation-zero/) | 역할극 | 브리핑 슬라이드, 학생 카드 8쪽 | [블로그](https://salt-light.tistory.com/61) |
 | 5 | 마태복음 9:1–8 · Matthew 9:1–8 | [그가 일어나기 전 · Before He Stood](lessons/05-matthew-9-before-he-stood/) | 이야기 게임(웹) · 약 20분 | [게임](apps/before-he-stood/) | [블로그](https://salt-light.tistory.com/62) |
 | 6 | 마태복음 14:22–33 · Matthew 14:22–33 | [새벽 3시 · The Fourth Watch](lessons/06-matthew-14-fourth-watch/) | 건너기 게임(웹) · 20분 | [게임](apps/fourth-watch/), 게임 뒤 슬라이드 | [블로그](https://salt-light.tistory.com/63) |
+| 7 | 마태복음 16:21–23 · Matthew 16:21–23 | [마지막 게시물 · The Last Post](lessons/07-matthew-16-the-last-post/) | 댓글 달기(웹) | [앱](apps/the-last-post/), 슬라이드 4쪽 | 게시 후 추가 |
 
-만든 순서대로예요. 1–3은 2026년 8–9월 에스라·느헤미야, 4–6은 10–11월 마태복음입니다.
+만든 순서대로예요. 1–3은 2026년 8–9월 에스라·느헤미야, 4–7은 10–11월 마태복음입니다.
 
 ## 웹 게임 · Apps
 
@@ -35,13 +36,13 @@ Activities made for a youth Sunday-school class: one passage, one activity, most
 
 ## 수업을 만드는 기준
 
-참여하면서 이해하고, "그랬구나"로 끝내지 않고, 그 자리에 서 보고, 재미있고, 너무 복잡하지 않게. 이 다섯 가지와 여섯 수업이 각각 어디서 아이의 생각을 뒤집는지는 [`docs/five-criteria.md`](docs/five-criteria.md)에 적어 두었습니다.
+참여하면서 이해하고, "그랬구나"로 끝내지 않고, 그 자리에 서 보고, 재미있고, 너무 복잡하지 않게. 이 다섯 가지와 각 수업이 어디서 아이의 생각을 뒤집는지는 [`docs/five-criteria.md`](docs/five-criteria.md)에 적어 두었습니다.
 
 ## 폴더 구조
 
 ```
 index.html                 앱 목록과 수업 목록 (첫 화면)
-lessons/                   수업별 진행안과 인쇄 자료 (01–06)
+lessons/                   수업별 진행안과 인쇄 자료 (01–07)
 apps/before-he-stood/      그가 일어나기 전 (이야기 게임, 도구와 테스트 포함)
 apps/fourth-watch/         새벽 3시 (index.html: 키보드 버전, mobile.html: 휴대폰 버전)
 apps/the-last-post/        마지막 게시물 (index.html: 지어낸 앱의 글·댓글·스토리, tools/: 답장 프로그램)
