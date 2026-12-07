@@ -18,7 +18,7 @@ Activities made for a youth Sunday-school class: one passage, one activity, most
 | 4 | 마태복음 3:17–4:11 · Matthew 3:17–4:11 | [Operation Zero · 작전명: 제로](lessons/04-matthew-4-operation-zero/) | 역할극 | 브리핑 슬라이드, 학생 카드 8쪽 | [블로그](https://salt-light.tistory.com/61) |
 | 5 | 마태복음 9:1–8 · Matthew 9:1–8 | [그가 일어나기 전 · Before He Stood](lessons/05-matthew-9-before-he-stood/) | 이야기 게임(웹) · 약 20분 | [게임](apps/before-he-stood/) | [블로그](https://salt-light.tistory.com/62) |
 | 6 | 마태복음 14:22–33 · Matthew 14:22–33 | [새벽 3시 · The Fourth Watch](lessons/06-matthew-14-fourth-watch/) | 건너기 게임(웹) · 20분 | [게임](apps/fourth-watch/), 게임 뒤 슬라이드 | [블로그](https://salt-light.tistory.com/63) |
-| 7 | 마태복음 16:21–23 · Matthew 16:21–23 | [마지막 게시물 · The Last Post](lessons/07-matthew-16-the-last-post/) | 댓글 달기(웹) | [앱](apps/the-last-post/), 슬라이드 4쪽 | 게시 후 추가 |
+| 7 | 마태복음 16:21–23 · Matthew 16:21–23 | [마지막 게시물 · The Last Post](lessons/07-matthew-16-the-last-post/) | 댓글 달기(웹) | [앱](apps/the-last-post/), 슬라이드 4쪽 | [블로그](https://salt-light.tistory.com/64) |
 
 만든 순서대로예요. 1–3은 2026년 8–9월 에스라·느헤미야, 4–7은 10–11월 마태복음입니다.
 

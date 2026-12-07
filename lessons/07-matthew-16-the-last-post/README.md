@@ -1,6 +1,6 @@
 # 아껴서 한 말에 "사탄아"가 돌아왔다 — 마태복음 16:21~23
 
-마지막 게시물 · The Last Post · 댓글 달기(웹) · 설교 앞에 하는 활동 · 선생님 컴퓨터와 TV, 아이들 휴대폰 · 블로그 글: 게시 후 추가
+마지막 게시물 · The Last Post · 댓글 달기(웹) · 설교 앞에 하는 활동 · 선생님 컴퓨터와 TV, 아이들 휴대폰 · 블로그 글: <https://salt-light.tistory.com/64>
 
 An opener for Matthew 16:21–23. The class comments on a made-up artist's last post before he deletes his account; then Peter's words in 16:22 turn out to be one more comment in the same thread.
 
